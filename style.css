@@ -132,3 +132,340 @@ h3 {
 main p {
     line-height: 1.6;
 }
+
+/*Booking form css*/
+
+.booking-container {
+    width: 90%;
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.booking-intro {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.booking-intro h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.booking-intro p {
+    color: #A1A1AA;
+    line-height: 1.6;
+}
+
+.booking-form {
+    background-color: #1C1E26;
+    padding: 30px;
+    border: 1px solid #343640;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+.booking-form fieldset {
+    border: 1px solid #41434C;
+    border-radius: 8px;
+    padding: 22px;
+    margin-bottom: 25px;
+    min-width: 0;
+}
+
+.booking-form legend {
+    color: #E63946;
+    font-size: 1.1rem;
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    color: #E4E4E7;
+    font-weight: 500;
+}
+
+.booking-form label {
+    color: #D4D4D8;
+}
+
+.booking-form input:not([type="radio"]):not([type="checkbox"]),
+.booking-form select,
+.booking-form textarea {
+    width: 100%;
+    padding: 12px;
+    background-color: #292B35;
+    color: #FFFFFF;
+    border: 1px solid #454753;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-family: inherit;
+    box-sizing: border-box;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.booking-form input:focus,
+.booking-form select:focus,
+.booking-form textarea:focus {
+    outline: none;
+    border-color: #E63946;
+    box-shadow: 0 0 0 3px rgba(230, 57, 70, 0.2);
+}
+
+.radio-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 12px;
+}
+
+.radio-option {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.radio-option input,
+.booking-form input[type="checkbox"] {
+    accent-color: #E63946;
+    cursor: pointer;
+}
+
+.radio-option label {
+    cursor: pointer;
+}
+
+.payment-info input[type="radio"] {
+    accent-color: #E63946;
+    cursor: pointer;
+}
+
+.booking-form textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.additional-info input[type="checkbox"] {
+    margin-right: 8px;
+}
+
+.booking-form input[type="submit"],
+.booking-form input[type="reset"] {
+    padding: 13px 22px;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.booking-form input[type="submit"] {
+    background-color: #E63946;
+    color: white;
+}
+
+.booking-form input[type="reset"] {
+    background-color: #393B45;
+    color: white;
+}
+
+.booking-form input[type="submit"]:hover {
+    background-color: #C92F3B;
+    transform: translateY(-2px);
+}
+
+.booking-form input[type="reset"]:hover {
+    background-color: #50525E;
+    transform: translateY(-2px);
+}
+
+@media screen and (max-width: 600px) {
+    .booking-container {
+        width: 95%;
+        padding: 10px;
+    }
+
+    .booking-form {
+        padding: 18px;
+    }
+
+    .booking-form fieldset {
+        padding: 15px;
+    }
+
+    .radio-group {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .booking-intro h2 {
+        font-size: 1.5rem;
+    }
+
+    .booking-form input[type="submit"],
+    .booking-form input[type="reset"] {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}
+
+
+/*cinema page style*/
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #111218;
+    color: #E4E4E7;
+    margin: 0;
+    padding: 0;
+}
+
+.cinemas-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+.cinemas-intro {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.cinemas-intro h2 {
+    color: #E63946;
+    font-size: 2rem;
+}
+
+.cinemas-intro p {
+    color: #A1A1AA;
+    line-height: 1.6;
+}
+
+.cinema-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.cinema-card {
+    display: flex;
+    flex-direction: column;
+    background-color: #1C1E26;
+    border: 1px solid #343640;
+    border-radius: 10px;
+    overflow: hidden;
+    padding: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.cinema-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+.cinema-image {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.cinema-info {
+    padding: 10px 5px;
+}
+
+.cinema-card h3 {
+    color: #e2bbbb;
+    font-size: 1.4rem;
+    margin-bottom: 15px;
+}
+
+.cinema-info h4 {
+    color: #FFFFFF;
+    margin-bottom: 8px;
+}
+
+.cinema-info p {
+    color: #D4D4D8;
+    line-height: 1.6;
+}
+
+.cinema-info ul {
+    padding-left: 25px;
+    line-height: 1.8;
+    color: #A1A1AA;
+}
+
+.cinema-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.cinema-links a {
+    display: inline-block;
+    background-color: #E63946;
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.cinema-links a:hover {
+    background-color: #C92F3B;
+    transform: translateY(-2px);
+}
+
+.cinema-details {
+    border-top: 1px solid #41434C;
+    padding-top: 12px;
+    margin-top: 15px;
+}
+
+.cinema-details summary {
+    color: #E63946;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.cinema-details p {
+    color: #A1A1AA;
+    line-height: 1.6;
+}
+
+@media screen and (max-width: 800px) {
+    .cinema-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .cinemas-container {
+        width: 95%;
+    }
+
+    .cinemas-intro h2 {
+        font-size: 1.6rem;
+    }
+
+ 
+
+    .cinema-links {
+        flex-direction: column;
+    }
+
+    .cinema-links a {
+        text-align: center;
+    }
+}

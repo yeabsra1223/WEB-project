@@ -6,10 +6,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CineBook | Cinemas</title>
+       <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-<header>
+<header class="site-header">
 
     <h1>CineBook</h1>
     <h2>Explore Cinemas in Addis Ababa</h2>
@@ -19,28 +20,34 @@
         Find a cinema and enjoy your favorite movies.
     </p>
 
-    <nav>
+    <nav class="main-nav">
         <a href="index.html">Home</a> |
         <a href="cinemas.html">Cinemas</a> |
         <a href="Booking.html">Book Tickets</a>|
         <a href="contact.html">Contact Us</a>
     </nav>
 
-    <hr>
 
-    <main>
+  <main class="cinemas-container">
 
+<section class="cinemas-intro">
     <h2>Our Cinemas</h2>
+    <p>
+        Discover popular cinemas across Addis Ababa.
+        Find a cinema and enjoy your favorite movies.
+    </p>
+</section>
 
- 
+<section class="cinema-card">
 
-<section>
     <h3>1. Century Cinema</h3>
 
-    <img src="images/century.jpeg"
+    <img class="cinema-image" 
+        src="images/century.jpeg"
          alt="Century Cinema at Century Mall"
          width="300">
 
+    <div class="cinema-info">
     <p><strong>Location:</strong> Century Mall, Gurd Shola, Addis Ababa.</p>
 
     <p>
@@ -74,18 +81,17 @@
             where visitors can also enjoy shopping and food.
         </p>
     </details>
+    </div>
 </section>
 
-<hr>
-
-
-<section>
+<section class="cinema-card">
     <h3>2. GAST Cinema</h3>
 
-    <img src="images/GAST.jpg"
-         alt="GAST Cinema in CMC"
+    <img class="cinema-image"
+         src="images/GAST.jpg"
+         alt="GAST Cinema in CMC Road, Addis Ababa"
          width="300">
-
+         <div class="cinema-info">
     <p><strong>Location:</strong> CMC Road, in front of St. Michael Church, Addis Ababa.</p>
 
     <p>
@@ -121,18 +127,18 @@
             It is located along CMC Road.
         </p>
     </details>
+        </div>
 </section>
 
-<hr>
-
-
-<section>
+<section class="cinema-card">
     <h3>3. Vamdas Entertainment</h3>
 
-    <img src="images/vamdas.jpg"
+    <img class="cinema-image"
+        src="images/vamdas.jpg"
          alt="Vamdas Entertainment in Megenagna"
          width="300">
-
+        
+<div class="cinema-info">
     <p><strong>Location:</strong> Megenagna, near Panorama Hotel, Addis Ababa.</p>
 
     <p>
@@ -168,19 +174,19 @@
             and live performances.
         </p>
     </details>
+    </div>
 </section>
 
-<hr>
-
-
-<section>
+<section class="cinema-card">
     <h3>4. Alem Cinema</h3>
 
-    <img src="images/alem.jpg"
+    <img class="cinema-image"
+         src="images/alem.jpg"
          alt="Alem Cinema in Addis Ababa"
          width="300">
 
-    <p><strong>Location:</strong> Africa Avenue, Bole, Addis Ababa.</p>
+    <div class="cinema-info">
+        <p><strong>Location:</strong> Africa Avenue, Bole, Addis Ababa.</p>
 
     <p>
         Alem Cinema is known for screening Ethiopian movies
@@ -215,24 +221,25 @@
             on Ethiopian films and theatrical productions.
         </p>
     </details>
+    </div>
 </section>
 
-<hr>
 
-
-<section>
+<section class="cinema-card">
     <h3>5. Ambassador Cinema</h3>
 
-    <img src="images/ambassador.jpg"
+    <img class="cinema-image"
+         src="images/ambassador.jpg"
          alt="Ambassador Cinema in Addis Ababa"
          width="300">
 
-    <p><strong>Location:</strong> Near Ethiopia Hotel, Addis Ababa.</p>
+    <div class="cinema-info">
+        <p><strong>Location:</strong> Near Ethiopia Hotel, Addis Ababa.</p>
 
-    <p>
-        Ambassador Cinema was included in the original
-        CineBook cinema directory as a central Addis Ababa venue.
-    </p>
+        <p>
+            Ambassador Cinema was included in the original
+            CineBook cinema directory as a central Addis Ababa venue.
+        </p>
 
     <h4>Information</h4>
     <ul>
@@ -240,7 +247,7 @@
         <li>Convenient access to nearby city attractions</li>
     </ul>
 
-    <p><strong>Contact:</strong> Not yet verified.</p>
+    <p><strong>Contact:</strong> 091 121 3211</p>
 
     <a href="https://www.google.com/maps/search/?api=1&query=Ambassador+Cinema+Addis+Ababa"
        target="_blank">Search Location</a>
@@ -253,18 +260,19 @@
             this listing.
         </p>
     </details>
+    </div>
 </section>
 
-<hr>
 
+<section class="cinema-card">
 
-<section>
     <h3>6. Eliana Cinema</h3>
 
-    <img src="images/eliana.jpg"
+    <img class="cinema-image"
+         src="images/eliana.jpg"
          alt="Eliana Cinema in Addis Ababa"
          width="300">
-
+        <div class="cinema-info">
     <p><strong>Location:</strong> Churchill Avenue, Piazza, Addis Ababa.</p>
 
     <p>
@@ -300,12 +308,13 @@
             screenings with a modern cinema experience.
         </p>
     </details>
+    </div>
 </section>
     </main>
 
 <hr>
 
-    <footer>
+    <footer class="site-footer">
         <p>&copy; 2026 CineBook. All Rights Reserved.</p>
         <p>Discover Movies. Explore Cinemas. Enjoy the Experience.</p>
     </footer>
