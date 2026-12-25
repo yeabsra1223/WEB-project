@@ -5,43 +5,57 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CineBook | Booking</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <header>
+  <header class="site-header">
     <h1>CineBook</h1>
     <h2>Book Your Tickets</h2>
     </header>
 
-        <nav>
+        <nav class="main-nav">
         <a href="index.html">Home</a> |
         <a href="Booking.html">Book Tickets</a> |
         <a href="cinemas.html">Cinemas</a> |
         <a href="contact.html">Contact</a>
     </nav>
-    <main>
+   <main class="booking-container">
+
+       <section class="booking-intro">
+        <h2>Reserve Your Movie Experience</h2>
+
     <p>Complete the form below to reserve your cinema experience.</p>
+       </section>
 
-    <form>
+    <form class="booking-form">
 
-        <fieldset>
+         <fieldset>
             <legend>Customer Information</legend>
 
+            <div class="form-group">
             <label for="fullname">Full Name:</label>
-            <input type="text" id="fullname" name="fullname" required>
+            <input type="text" id="fullname" name="fullname" autocomplete="name" required >
+            </div>
             <br><br>
+
+            <div class="form-group">
 
             <label for="email">Email Address:</label>
-            <input type="email" id="email" name="email" required>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+             </div>
             <br><br>
-
+            
+            
+        <div class="form-group">
             <label for="phone">Phone Number:</label>
-            <input type="tel" id="phone" name="phone">
+            <input type="tel" id="phone" name="phone" autocomplete="tel">
+            </div>
         </fieldset>
 
         <br>
 
-        <fieldset>
+        <fieldset class="movie-selection">
             <legend>Movie Selection</legend>
 
             <label for="movie">Select a Movie:</label>
@@ -78,7 +92,7 @@
 
         <br>
 
-        <fieldset>
+        <fieldset class="ticket-info">
             <legend>Ticket Information</legend>
 
             <label for="seats">Number of Tickets:</label>
@@ -86,20 +100,26 @@
             <br><br>
 
             <p>Select Ticket Type:</p>
+            <div class="radio-group">
+              <div class="radio-option">
 
             <input type="radio" id="standard" name="ticket" value="standard" required>
             <label for="standard">Standard</label>
-
+              </div>
+                 <div class="radio-option">
             <input type="radio" id="vip" name="ticket" value="vip">
             <label for="vip">VIP</label>
-
+              </div>
+                 <div class="radio-option">
             <input type="radio" id="student" name="ticket" value="student">
             <label for="student">Student</label>
+                </div>
+            </div>
         </fieldset>
 
         <br>
 
-        <fieldset>
+        <fieldset class="payment-info">
             <legend>Payment Preference</legend>
 
             <input type="radio" id="telebirr" name="payment" value="telebirr">
@@ -114,7 +134,7 @@
 
         <br>
 
-        <fieldset>
+        <fieldset class="additional-info">
             <legend>Additional Information</legend>
 
             <label for="requests">Special Requests:</label>
